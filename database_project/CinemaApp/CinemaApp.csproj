@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CinemaApp</AssemblyName>
+    <RootNamespace>CinemaApp</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    ══════════════════════════════════════════════════════════════
+    FUTURE: When SQL Server is ready, uncomment these two lines:
+
+    <PackageReference Include="Microsoft.EntityFrameworkCore"           Version="8.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.*" />
+
+    Then run in Package Manager Console:
+        Add-Migration InitialCreate
+        Update-Database
+    ══════════════════════════════════════════════════════════════
+  -->
+
+</Project>
